@@ -1,4 +1,4 @@
-import { ArrowDownRight, Github, Linkedin, Mail, MapPin } from 'lucide-react'
+import { ArrowDownRight, FileText, Github, Linkedin, Mail, MapPin } from 'lucide-react'
 
 export function Hero({ profile }) {
   return (
@@ -51,6 +51,18 @@ export function Hero({ profile }) {
             >
               Get in Touch
             </a>
+
+            {profile.resumeUrl && (
+              <a
+                href={profile.resumeUrl}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center gap-2 rounded-lg border border-[var(--border-strong)] bg-[var(--surface-elevated)] px-5 py-2.5 text-sm font-semibold text-[var(--text)] transition-all duration-200 hover:bg-[var(--surface-muted)] active:scale-[0.98]"
+              >
+                <FileText className="h-4 w-4" aria-hidden="true" />
+                Resume
+              </a>
+            )}
           </div>
 
           <div className="hero-enter hero-delay-4 mt-8 flex flex-wrap items-center justify-center gap-x-5 gap-y-2.5 border-t border-[var(--border)] pt-5 text-sm text-[var(--text-muted)] md:justify-start">
