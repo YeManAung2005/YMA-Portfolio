@@ -1,0 +1,31 @@
+[
+  {
+    "category": "Frontend",
+    "items": [
+      "React",
+      "JavaScript (ES6+)",
+      "HTML5",
+      "CSS3",
+      "Tailwind CSS",
+      "Bootstrap 5",
+      "TanStack Query",
+      "TanStack Router"
+    ]
+  },
+  {
+    "category": "Backend & Data",
+    "items": [
+      "Node.js",
+      "Express 5",
+      "MongoDB",
+      "Mongoose",
+      "REST APIs"
+    ]
+  },
+  {
+    "category": "Tooling & Workflow",
+    "items": [
+      "Git & GitHub"
+    ]
+  }
+]

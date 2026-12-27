@@ -1,0 +1,110 @@
+[
+  {
+    "id": "ys-journal",
+    "title": "Y's Journal",
+    "summary": "A private, offline-capable personal workspace combining a Trading Journal, Learning Tracker, and Daily Journal.",
+    "description": "Designed and built as a locally hosted, browser-based productivity suite with strict module isolation. Trading, Learning, and Personal Journal each use separate schemas, services, and routes so private journal notes never leak into analytics or exports.",
+    "problem": "Tracking trades, study progress, and daily reflections across separate apps creates friction, risks mixing private notes with public metrics, and introduces floating-point rounding errors in financial tracking.",
+    "solution": "Built a unified React + Express + MongoDB workspace featuring a server-authoritative financial engine using integer micro-USD (decimal.js), Sharp private screenshot delivery, Workbox offline shell caching with encrypted Dexie IndexedDB storage, and a local PNG Poster Studio.",
+    "category": "Full-Stack",
+    "featured": true,
+    "year": "2026",
+    "tags": ["React 19", "Vite", "Tailwind CSS 4", "Node.js", "Express 5", "MongoDB", "Zod"],
+    "image": "/images/projects/ys-journal.svg",
+    "imageAlt": "Y's Journal workspace interface preview showing Trading Journal, Learning Tracker, Daily Journal, and offline sync status.",
+    "liveUrl": "",
+    "repoUrl": "https://github.com/YeManAung2005/Y-s-Journal",
+    "isPrivateRepo": false,
+    "highlights": [
+      "Isolated modules for Trading, Learning, and private Daily Journal",
+      "Server-authoritative calculations with decimal.js integer micro-USD units",
+      "Offline-first app shell and encrypted IndexedDB mutation queue",
+      "Poster Studio for local PNG rendering of trading and study recaps"
+    ]
+  },
+  {
+    "id": "university-management-system",
+    "title": "University Management System",
+    "summary": "Collaborative academic application focused on organizing university information and supporting management workflows.",
+    "description": "An academic software project developed collaboratively to organize core university information and streamline day-to-day university management workflows. Update this entry in src/data/projects.json with your specific role, tech stack, and implemented endpoints or modules.",
+    "problem": "University information and administrative workflows are difficult to coordinate reliably when scattered across disconnected records and manual processes.",
+    "solution": "Collaborated on structuring an application centered on clear academic data organization and management workflows.",
+    "category": "Academic",
+    "featured": true,
+    "year": "Collaboration",
+    "tags": ["Collaboration", "Academic Project", "System Design"],
+    "image": "/images/projects/university-management.svg",
+    "imageAlt": "University Management System interface preview showing organized academic records and workflow modules.",
+    "liveUrl": "",
+    "repoUrl": "",
+    "isPrivateRepo": false,
+    "highlights": [
+      "Focused on organizing university records and management workflows",
+      "Collaborative academic software project — ready to add your exact role, stack, and features"
+    ]
+  },
+  {
+    "id": "ecommerce-project",
+    "title": "Ecommerce Storefront",
+    "summary": "A responsive multi-page online store featuring catalog browsing, product detail views, a shopping cart, and blog.",
+    "description": "A clean, multi-page e-commerce web application built to deliver a complete shopping flow — from landing page and product discovery to single-product inspection, cart management, and editorial content.",
+    "problem": "Online stores need intuitive navigation and responsive layouts across desktop and mobile so shoppers can browse products, inspect details, and reach the cart without friction.",
+    "solution": "Structured dedicated pages for Home, Shop, Product Details, Cart, Blog, About, and Contact using semantic HTML5, modular CSS, Bootstrap 5 grid utilities, and interactive JavaScript.",
+    "category": "Frontend",
+    "featured": true,
+    "year": "2026",
+    "tags": ["HTML5", "CSS3", "JavaScript", "Bootstrap 5"],
+    "image": "/images/projects/ecommerce.svg",
+    "imageAlt": "Ecommerce Storefront preview showing navigation bar, hero banner, and responsive product grid cards.",
+    "liveUrl": "",
+    "repoUrl": "",
+    "isPrivateRepo": true,
+    "highlights": [
+      "7 structured pages: Home, Shop, Product Details, Cart, Blog, About, and Contact",
+      "Responsive product grid and mobile-friendly navigation with Bootstrap 5",
+      "Interactive storefront behaviors powered by vanilla JavaScript"
+    ]
+  },
+  {
+    "id": "titanic-survival-prediction-system",
+    "title": "Titanic Survival Prediction System",
+    "summary": "Collaborative data science project applying a data-driven classification approach to predict passenger survival outcomes.",
+    "description": "A collaborative data science project exploring how passenger attributes can be used to predict survival outcomes as a binary classification problem. Update this entry in src/data/projects.json with your specific model, tools, and evaluation metrics.",
+    "problem": "Predicting survival outcomes from passenger data requires framing historical records into a structured classification problem.",
+    "solution": "Applied a data-driven approach to explore passenger features and model survival classification outcomes.",
+    "category": "Data Science",
+    "featured": false,
+    "year": "Collaboration",
+    "tags": ["Collaboration", "Data Science", "Classification"],
+    "image": "/images/projects/titanic-survival.svg",
+    "imageAlt": "Titanic Survival Prediction System preview showing feature distribution chart and binary outcome classes.",
+    "liveUrl": "",
+    "repoUrl": "",
+    "isPrivateRepo": false,
+    "highlights": [
+      "Framed passenger survival prediction as a data-driven classification task",
+      "Collaborative project — ready to add exact tools, algorithms, and evaluation results"
+    ]
+  },
+  {
+    "id": "intelligence-appearance-recommendation-system",
+    "title": "Intelligence Appearance Recommendation System",
+    "summary": "Collaborative academic software project exploring a system that generates appearance recommendations.",
+    "description": "An academic software project developed collaboratively to explore the design and implementation of a recommendation system for appearance suggestions. Update this entry in src/data/projects.json with your specific role, technologies, and recommendation logic.",
+    "problem": "Translating user inputs into relevant appearance suggestions requires designing a clear, repeatable recommendation flow.",
+    "solution": "Explored the design and implementation of a software pipeline that takes inputs and generates appearance recommendations.",
+    "category": "Academic",
+    "featured": false,
+    "year": "Collaboration",
+    "tags": ["Collaboration", "Academic Project", "Recommendations"],
+    "image": "/images/projects/appearance-recommendation.svg",
+    "imageAlt": "Intelligence Appearance Recommendation System preview showing user inputs, matching logic, and recommendations flow.",
+    "liveUrl": "",
+    "repoUrl": "",
+    "isPrivateRepo": false,
+    "highlights": [
+      "Designed and explored software workflows for generating appearance recommendations",
+      "Collaborative academic project — ready to add exact stack, features, and your contribution"
+    ]
+  }
+]

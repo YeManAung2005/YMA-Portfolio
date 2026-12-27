@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="light dark" />
+  <script>
+    try {
+      document.querySelector('meta[name="color-scheme"]').content =
+        localStorage.getItem('color-scheme') ?? 'light dark';
+    } catch {
+      // Storage unavailable; fall back to system preference.
+    }
+  </script>
+
+  <title>Ye Man Aung — Developer Portfolio</title>
+  <meta name="description"
+    content="Personal developer portfolio of Ye Man Aung. Building clean, responsive web applications with React, JavaScript, and modern web standards." />
+  <meta name="theme-color" content="#191919" media="(prefers-color-scheme: dark)" />
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+
+  <link rel="icon" type="image/png" href="/images/notion-face.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet" />
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Ye Man Aung — Developer Portfolio" />
+  <meta property="og:description"
+    content="Personal developer portfolio showcasing full-stack and frontend web projects built with React, JavaScript, and modern web standards." />
+  <meta property="og:image" content="/images/projects/ys-journal.svg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Ye Man Aung — Developer Portfolio" />
+  <meta name="twitter:description"
+    content="Personal developer portfolio showcasing full-stack and frontend web projects built with React, JavaScript, and modern web standards." />
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Ye Man Aung",
+        "alternateName": "YMA",
+        "url": "https://github.com/YeManAung2005",
+        "sameAs": [
+          "https://github.com/YeManAung2005",
+          "https://linkedin.com/in/yemanaung"
+        ],
+        "jobTitle": "Web Developer"
+      }
+    </script>
+</head>
+
+<body>
+  <div id="root"></div>
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+
+</html>

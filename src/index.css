@@ -1,0 +1,381 @@
+@import "tailwindcss";
+
+/* Notion-inspired monochrome black & white palette using <meta name="color-scheme"> */
+:root {
+  color-scheme: light dark;
+
+  --bg: light-dark(#ffffff, #191919);
+  --surface: light-dark(#f7f6f3, #202020);
+  --surface-elevated: light-dark(#ffffff, #242424);
+  --surface-muted: light-dark(#efefec, #2f2f2f);
+  --text: light-dark(#191919, #efefef);
+  --text-muted: light-dark(#61615e, #9b9b9b);
+  --border: light-dark(#e2e2de, #303030);
+  --border-strong: light-dark(#c9c9c3, #484848);
+  --accent: light-dark(#191919, #f2f2f2);
+  --accent-strong: light-dark(#000000, #ffffff);
+  --accent-soft: light-dark(#efefec, #2d2d2d);
+  --accent-contrast: light-dark(#ffffff, #191919);
+  --danger: light-dark(#b91c1c, #f87171);
+  --danger-bg: light-dark(#fef2f2, rgba(239, 68, 68, 0.12));
+  --success: light-dark(#15803d, #4ade80);
+  --success-bg: light-dark(#f0fdf4, rgba(34, 197, 94, 0.12));
+  --grid-dot: light-dark(rgba(25, 25, 25, 0.1), rgba(255, 255, 255, 0.08));
+  --grid-line: light-dark(rgba(25, 25, 25, 0.04), rgba(255, 255, 255, 0.032));
+  --sheen: light-dark(rgba(25, 25, 25, 0.04), rgba(255, 255, 255, 0.05));
+  --portrait-bg: light-dark(
+    radial-gradient(circle at 50% 34%, #ffffff 0%, #eae9e4 100%),
+    radial-gradient(circle at 50% 34%, #3c3c3c 0%, #242424 100%)
+  );
+  --shadow-card: light-dark(
+    0 1px 3px rgba(0, 0, 0, 0.05),
+    0 1px 3px rgba(0, 0, 0, 0.35)
+  );
+  --shadow-card-hover: light-dark(
+    0 12px 30px -12px rgba(0, 0, 0, 0.13),
+    0 16px 36px -14px rgba(0, 0, 0, 0.62)
+  );
+  --header-bg: light-dark(rgba(255, 255, 255, 0.86), rgba(25, 25, 25, 0.86));
+}
+
+:root:has(> head > meta[name="color-scheme"][content="dark"]) {
+  color-scheme: dark;
+}
+
+:root:has(> head > meta[name="color-scheme"][content="light"]) {
+  color-scheme: light;
+}
+
+/* Theme toggle icon branching */
+.theme-icon-dark,
+.theme-label-dark {
+  display: none;
+}
+
+:root:has(> head > meta[name="color-scheme"][content="dark"]) .theme-icon-light,
+:root:has(> head > meta[name="color-scheme"][content="dark"]) .theme-label-light {
+  display: none;
+}
+
+:root:has(> head > meta[name="color-scheme"][content="dark"]) .theme-icon-dark,
+:root:has(> head > meta[name="color-scheme"][content="dark"]) .theme-label-dark {
+  display: inline-flex;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not(:has(> head > meta[name="color-scheme"][content="light"])) .theme-icon-light,
+  :root:not(:has(> head > meta[name="color-scheme"][content="light"])) .theme-label-light {
+    display: none;
+  }
+
+  :root:not(:has(> head > meta[name="color-scheme"][content="light"])) .theme-icon-dark,
+  :root:not(:has(> head > meta[name="color-scheme"][content="light"])) .theme-label-dark {
+    display: inline-flex;
+  }
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-elevated: var(--surface-elevated);
+  --color-surface-muted: var(--surface-muted);
+  --color-text: var(--text);
+  --color-text-muted: var(--text-muted);
+  --color-border: var(--border);
+  --color-border-strong: var(--border-strong);
+  --color-accent: var(--accent);
+  --color-accent-strong: var(--accent-strong);
+  --color-accent-soft: var(--accent-soft);
+  --color-accent-contrast: var(--accent-contrast);
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: var(--font-sans);
+  background-color: var(--bg);
+  color: var(--text);
+}
+
+body {
+  position: relative;
+  min-height: 100vh;
+  background-color: var(--bg);
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  overflow-x: clip;
+}
+
+/* Notion notebook dot-grid + OnePlus-inspired precision geometric ambient layer */
+.page-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background-image:
+    radial-gradient(circle at 82% 14%, var(--sheen), transparent 36%),
+    linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px),
+    radial-gradient(var(--grid-dot) 1px, transparent 1px);
+  background-size: 100% 100%, 96px 96px, 96px 96px, 24px 24px;
+  background-position: 0 0, -1px -1px, -1px -1px, 0 0;
+  mask-image: radial-gradient(ellipse 92% 85% at 50% 20%, black 48%, transparent 100%);
+  -webkit-mask-image: radial-gradient(ellipse 92% 85% at 50% 20%, black 48%, transparent 100%);
+}
+
+/* Subtle OnePlus precision diagonal sheen sweep */
+.page-sheen {
+  position: fixed;
+  top: -20%;
+  right: -10%;
+  width: 55vw;
+  height: 140vh;
+  z-index: 0;
+  pointer-events: none;
+  background: linear-gradient(
+    115deg,
+    transparent 42%,
+    var(--sheen) 50%,
+    transparent 58%
+  );
+  opacity: 0.7;
+  animation: sheen-drift 14s ease-in-out infinite alternate;
+}
+
+@keyframes sheen-drift {
+  0% {
+    transform: translate3d(-3%, 0, 0);
+  }
+  100% {
+    transform: translate3d(3%, 2%, 0);
+  }
+}
+
+/* Motion primitives */
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 14px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes menu-in {
+  from {
+    opacity: 0;
+    transform: translate3d(0, -6px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes card-filter-in {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 10px, 0) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+.hero-enter {
+  opacity: 0;
+  animation: fade-up 0.55s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.hero-delay-1 {
+  animation-delay: 50ms;
+}
+.hero-delay-2 {
+  animation-delay: 100ms;
+}
+.hero-delay-3 {
+  animation-delay: 150ms;
+}
+.hero-delay-4 {
+  animation-delay: 200ms;
+}
+
+.mobile-menu-enter {
+  animation: menu-in 180ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.card-filter-in {
+  opacity: 0;
+  animation: card-filter-in 340ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+/* Scroll-triggered reveal */
+.reveal {
+  opacity: 0;
+  transform: translate3d(0, 16px, 0);
+  transition:
+    opacity 0.5s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+/* Tactile card interaction */
+.card-lift {
+  transition:
+    transform 240ms cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 180ms ease,
+    box-shadow 240ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.card-lift:hover {
+  transform: translate3d(0, -3px, 0);
+  box-shadow: var(--shadow-card-hover);
+}
+
+/* Native <dialog> top-layer modal: inner scroll keeps rounded corners crisp */
+dialog:modal {
+  overscroll-behavior: contain;
+  margin: auto;
+  background-color: var(--surface-elevated);
+  color: var(--text);
+  border: 1px solid var(--border-strong);
+  border-radius: 1rem;
+  max-width: min(44rem, calc(100vw - 2rem));
+  max-height: calc(100dvh - 3rem);
+  width: 100%;
+  padding: 0;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 24px 48px -12px rgba(0, 0, 0, 0.42);
+  opacity: 1;
+  transform: translate3d(0, 0, 0) scale(1);
+  transition:
+    opacity 220ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 220ms cubic-bezier(0.22, 1, 0.36, 1),
+    display 220ms allow-discrete,
+    overlay 220ms allow-discrete;
+}
+
+dialog:not([open]) {
+  display: none;
+}
+
+@starting-style {
+  dialog:modal[open] {
+    opacity: 0;
+    transform: translate3d(0, 10px, 0) scale(0.98);
+  }
+}
+
+dialog::backdrop {
+  overflow: hidden;
+  overscroll-behavior: contain;
+  background-color: rgba(0, 0, 0, 0.58);
+  backdrop-filter: blur(5px);
+  opacity: 1;
+  transition:
+    opacity 200ms ease,
+    display 200ms allow-discrete,
+    overlay 200ms allow-discrete;
+}
+
+@starting-style {
+  dialog::backdrop {
+    opacity: 0;
+  }
+}
+
+/* Form validation: reveal errors only after interaction (:user-invalid) */
+.field-error {
+  display: none;
+  color: var(--danger);
+  font-size: 0.875rem;
+  line-height: 1.4;
+  margin-top: 0.375rem;
+}
+
+:is(input, textarea):is(:user-invalid, .user-invalid-fallback) {
+  border-color: var(--danger);
+  background-color: var(--danger-bg);
+}
+
+:is(input, textarea):is(:user-invalid, .user-invalid-fallback):focus-visible {
+  outline-color: var(--danger);
+}
+
+:is(input, textarea):is(:user-invalid, .user-invalid-fallback) + .field-error {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.4rem;
+}
+
+:is(input, textarea):is(:user-valid, .user-valid-fallback) {
+  border-color: var(--success);
+}
+
+/* Focus visibility */
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
+
+.skip-link {
+  position: fixed;
+  top: -100%;
+  left: 1rem;
+  z-index: 60;
+  padding: 0.625rem 1rem;
+  border-radius: 0.5rem;
+  background: var(--accent);
+  color: var(--accent-contrast);
+  font-weight: 600;
+  transition: top 150ms ease;
+}
+
+.skip-link:focus {
+  top: 1rem;
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .hero-enter,
+  .reveal,
+  .card-filter-in,
+  .mobile-menu-enter {
+    opacity: 1 !important;
+    transform: none !important;
+    animation: none !important;
+    transition: none !important;
+  }
+  .page-sheen {
+    animation: none !important;
+  }
+  .card-lift:hover {
+    transform: none;
+  }
+}

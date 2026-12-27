@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="ds-bg" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#0c4a6e" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#ds-bg)" />
+  <circle cx="140" cy="90" r="140" fill="#38bdf8" fill-opacity="0.12" />
+
+  <rect x="64" y="48" width="672" height="354" rx="16" fill="#0b1120" stroke="#334155" stroke-width="1.5" />
+  <rect x="64" y="48" width="672" height="40" rx="16" fill="#111827" />
+  <rect x="64" y="72" width="672" height="16" fill="#111827" />
+  <line x1="64" y1="88" x2="736" y2="88" stroke="#1e293b" stroke-width="1.5" />
+  <circle cx="90" cy="68" r="5" fill="#475569" />
+  <circle cx="108" cy="68" r="5" fill="#475569" />
+  <circle cx="126" cy="68" r="5" fill="#475569" />
+  <text x="154" y="72" font-family="JetBrains Mono, monospace" font-size="11" fill="#94a3b8">titanic-survival / classification</text>
+
+  <text x="96" y="128" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="600" fill="#f8fafc">Survival Classification Analysis</text>
+  <text x="96" y="148" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#94a3b8">Data-driven prediction modeling on passenger dataset</text>
+
+  <!-- Bar Chart Card -->
+  <rect x="96" y="172" width="368" height="198" rx="12" fill="#111827" stroke="#1e293b" />
+  <text x="116" y="198" font-family="JetBrains Mono, monospace" font-size="10" fill="#94a3b8">FEATURE DISTRIBUTION</text>
+  <line x1="116" y1="336" x2="444" y2="336" stroke="#1e293b" stroke-width="1.5" />
+  <rect x="136" y="246" width="44" height="90" rx="6" fill="#38bdf8" fill-opacity="0.85" />
+  <rect x="200" y="282" width="44" height="54" rx="6" fill="#475569" />
+  <rect x="264" y="228" width="44" height="108" rx="6" fill="#818cf8" fill-opacity="0.88" />
+  <rect x="328" y="268" width="44" height="68" rx="6" fill="#38bdf8" fill-opacity="0.6" />
+  <rect x="392" y="294" width="32" height="42" rx="6" fill="#475569" />
+
+  <!-- Classification Output Card -->
+  <rect x="484" y="172" width="220" height="198" rx="12" fill="#111827" stroke="#1e293b" />
+  <text x="504" y="198" font-family="JetBrains Mono, monospace" font-size="10" fill="#94a3b8">OUTCOME CLASSES</text>
+
+  <rect x="504" y="220" width="180" height="58" rx="8" fill="#0f172a" stroke="#1e293b" />
+  <circle cx="524" cy="249" r="6" fill="#4ade80" />
+  <text x="540" y="245" font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="600" fill="#f8fafc">Class 1: Survived</text>
+  <text x="540" y="262" font-family="JetBrains Mono, monospace" font-size="10" fill="#94a3b8">Binary target label</text>
+
+  <rect x="504" y="292" width="180" height="58" rx="8" fill="#0f172a" stroke="#1e293b" />
+  <circle cx="524" cy="321" r="6" fill="#94a3b8" />
+  <text x="540" y="317" font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="600" fill="#f8fafc">Class 0: Not Survived</text>
+  <text x="540" y="334" font-family="JetBrains Mono, monospace" font-size="10" fill="#94a3b8">Binary target label</text>
+</svg>

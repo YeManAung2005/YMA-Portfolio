@@ -1,0 +1,37 @@
+[
+  {
+    "id": "ecommerce-dev",
+    "period": "2025 — 2026",
+    "role": "Frontend Developer",
+    "organization": "Ecommerce Storefront (Personal Project)",
+    "location": "Remote",
+    "highlights": [
+      "Designed and coded a responsive multi-page storefront covering product discovery, detail pages, shopping cart, and blog.",
+      "Practiced mobile-first CSS architecture, Bootstrap 5 layout systems, and clean vanilla JavaScript interactions."
+    ],
+    "tech": [
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "Bootstrap 5"
+    ]
+  },
+  {
+    "id": "ys-journal-dev",
+    "period": "2026 — Present",
+    "role": "Creator & Full-Stack Developer",
+    "organization": "Y's Journal (Personal Project)",
+    "location": "Remote",
+    "highlights": [
+      "Architected an offline-capable productivity suite uniting trading analytics, learning tracking, and private daily journaling.",
+      "Implemented server-authoritative financial math in integer micro-USD units, authenticated private file delivery, and encrypted IndexedDB caching.",
+      "Built automated verification workflows with ESLint, Prettier, Vitest, and production Vite builds."
+    ],
+    "tech": [
+      "React 19",
+      "Express 5",
+      "MongoDB",
+      "Tailwind CSS 4"
+    ]
+  }
+]
