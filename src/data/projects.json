@@ -9,7 +9,15 @@
     "category": "Full-Stack",
     "featured": true,
     "year": "2026",
-    "tags": ["React 19", "Vite", "Tailwind CSS 4", "Node.js", "Express 5", "MongoDB", "Zod"],
+    "tags": [
+      "React 19",
+      "Vite",
+      "Tailwind CSS 4",
+      "Node.js",
+      "Express 5",
+      "MongoDB",
+      "Zod"
+    ],
     "image": "/images/projects/ys-journal.svg",
     "imageAlt": "Y's Journal workspace interface preview showing Trading Journal, Learning Tracker, Daily Journal, and offline sync status.",
     "liveUrl": "",
@@ -32,7 +40,11 @@
     "category": "Academic",
     "featured": true,
     "year": "Collaboration",
-    "tags": ["Collaboration", "Academic Project", "System Design"],
+    "tags": [
+      "Collaboration",
+      "Academic Project",
+      "System Design"
+    ],
     "image": "/images/projects/university-management.svg",
     "imageAlt": "University Management System interface preview showing organized academic records and workflow modules.",
     "liveUrl": "",
@@ -53,7 +65,12 @@
     "category": "Frontend",
     "featured": true,
     "year": "2026",
-    "tags": ["HTML5", "CSS3", "JavaScript", "Bootstrap 5"],
+    "tags": [
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "Bootstrap 5"
+    ],
     "image": "/images/projects/ecommerce.svg",
     "imageAlt": "Ecommerce Storefront preview showing navigation bar, hero banner, and responsive product grid cards.",
     "liveUrl": "",
@@ -75,7 +92,11 @@
     "category": "Data Science",
     "featured": false,
     "year": "Collaboration",
-    "tags": ["Collaboration", "Data Science", "Classification"],
+    "tags": [
+      "Collaboration",
+      "Data Science",
+      "Classification"
+    ],
     "image": "/images/projects/titanic-survival.svg",
     "imageAlt": "Titanic Survival Prediction System preview showing feature distribution chart and binary outcome classes.",
     "liveUrl": "",
@@ -93,10 +114,14 @@
     "description": "An academic software project developed collaboratively to explore the design and implementation of a recommendation system for appearance suggestions. Update this entry in src/data/projects.json with your specific role, technologies, and recommendation logic.",
     "problem": "Translating user inputs into relevant appearance suggestions requires designing a clear, repeatable recommendation flow.",
     "solution": "Explored the design and implementation of a software pipeline that takes inputs and generates appearance recommendations.",
-    "category": "Academic",
+    "category": "Computer Vision",
     "featured": false,
     "year": "Collaboration",
-    "tags": ["Collaboration", "Academic Project", "Recommendations"],
+    "tags": [
+      "Collaboration",
+      "Academic Project",
+      "Recommendations"
+    ],
     "image": "/images/projects/appearance-recommendation.svg",
     "imageAlt": "Intelligence Appearance Recommendation System preview showing user inputs, matching logic, and recommendations flow.",
     "liveUrl": "",
