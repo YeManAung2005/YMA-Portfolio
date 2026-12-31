@@ -77,8 +77,8 @@
     "image": "/images/projects/ecommerce.svg",
     "imageAlt": "Ecommerce Storefront preview showing navigation bar, hero banner, and responsive product grid cards.",
     "liveUrl": "",
-    "repoUrl": "",
-    "isPrivateRepo": true,
+    "repoUrl": "https://github.com/YeManAung2005/Ecommerce-Project",
+    "isPrivateRepo": false,
     "highlights": [
       "7 structured pages: Home, Shop, Product Details, Cart, Blog, About, and Contact",
       "Responsive product grid and mobile-friendly navigation with Bootstrap 5",
