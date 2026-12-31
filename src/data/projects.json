@@ -33,17 +33,19 @@
   {
     "id": "university-management-system",
     "title": "University Management System",
-    "summary": "Collaborative academic application focused on organizing university information and supporting management workflows.",
-    "description": "An academic software project developed collaboratively to organize core university information and streamline day-to-day university management workflows. Update this entry in src/data/projects.json with your specific role, tech stack, and implemented endpoints or modules.",
+    "summary": "Collaborative academic web application for organizing university information and management workflows; I built most of the frontend pages.",
+    "description": "A collaborative academic project to organize core university information and support day-to-day management workflows. As the frontend developer, I built most of the application's pages using HTML, CSS, JavaScript, and Bootstrap.",
     "problem": "University information and administrative workflows are difficult to coordinate reliably when scattered across disconnected records and manual processes.",
-    "solution": "Collaborated on structuring an application centered on clear academic data organization and management workflows.",
+    "solution": "Built the frontend pages with HTML, CSS, JavaScript, and Bootstrap, focusing on clear layouts for academic records and management workflows.",
     "category": "Academic",
     "featured": true,
-    "year": "Collaboration",
+    "year": "Academic",
     "tags": [
-      "Collaboration",
-      "Academic Project",
-      "System Design"
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Bootstrap",
+      "Frontend"
     ],
     "image": "/images/projects/university-management.svg",
     "imageAlt": "University Management System interface preview showing organized academic records and workflow modules.",
@@ -51,8 +53,9 @@
     "repoUrl": "",
     "isPrivateRepo": false,
     "highlights": [
-      "Focused on organizing university records and management workflows",
-      "Collaborative academic software project — ready to add your exact role, stack, and features"
+      "Frontend developer for the team project",
+      "Built most of the application pages",
+      "Responsive layouts with Bootstrap, HTML, CSS, and JavaScript"
     ]
   },
   {
@@ -85,17 +88,19 @@
   {
     "id": "titanic-survival-prediction-system",
     "title": "Titanic Survival Prediction System",
-    "summary": "Collaborative data science project applying a data-driven classification approach to predict passenger survival outcomes.",
-    "description": "A collaborative data science project exploring how passenger attributes can be used to predict survival outcomes as a binary classification problem. Update this entry in src/data/projects.json with your specific model, tools, and evaluation metrics.",
+    "summary": "Team data science project I led, using Python, Pandas, and scikit-learn to predict passenger survival and study which factors were linked to death rates.",
+    "description": "A collaborative data science project framing Titanic passenger survival as a binary classification problem. As team leader, I worked with Python, Pandas, and scikit-learn, evaluated model metrics, and used correlation analysis to examine which passenger categories were most strongly associated with survival and death rates.",
     "problem": "Predicting survival outcomes from passenger data requires framing historical records into a structured classification problem.",
-    "solution": "Applied a data-driven approach to explore passenger features and model survival classification outcomes.",
+    "solution": "Explored passenger features with Pandas, trained classification models with scikit-learn, evaluated them with standard metrics, and compared category-level death rates and correlations to identify the strongest survival factors.",
     "category": "Data Science",
     "featured": false,
-    "year": "Collaboration",
+    "year": "Academic",
     "tags": [
-      "Collaboration",
-      "Data Science",
-      "Classification"
+      "Python",
+      "Pandas",
+      "scikit-learn",
+      "Classification",
+      "Team Lead"
     ],
     "image": "/images/projects/titanic-survival.svg",
     "imageAlt": "Titanic Survival Prediction System preview showing feature distribution chart and binary outcome classes.",
@@ -103,24 +108,26 @@
     "repoUrl": "",
     "isPrivateRepo": false,
     "highlights": [
-      "Framed passenger survival prediction as a data-driven classification task",
-      "Collaborative project — ready to add exact tools, algorithms, and evaluation results"
+      "Led the project team",
+      "Built and evaluated survival classification models with scikit-learn",
+      "Used correlation and category death-rate analysis to find the factors most linked to survival"
     ]
   },
   {
     "id": "intelligence-appearance-recommendation-system",
     "title": "Intelligence Appearance Recommendation System",
-    "summary": "Collaborative academic software project exploring a system that generates appearance recommendations.",
-    "description": "An academic software project developed collaboratively to explore the design and implementation of a recommendation system for appearance suggestions. Update this entry in src/data/projects.json with your specific role, technologies, and recommendation logic.",
+    "summary": "Academic recommendation project I led, integrating webcam photo capture with a Hugging Face face-shape model to support appearance recommendations.",
+    "description": "A collaborative academic project exploring appearance recommendations from a user's photo or video. As project leader, I handled the integration work: capturing images through the webcam and connecting a Hugging Face model to analyze face shape from photos or video frames.",
     "problem": "Translating user inputs into relevant appearance suggestions requires designing a clear, repeatable recommendation flow.",
-    "solution": "Explored the design and implementation of a software pipeline that takes inputs and generates appearance recommendations.",
+    "solution": "Integrated webcam capture with a Hugging Face face-shape model so a captured photo or video frame could be analyzed and used as input for appearance recommendations.",
     "category": "Computer Vision",
     "featured": false,
-    "year": "Collaboration",
+    "year": "Academic",
     "tags": [
-      "Collaboration",
-      "Academic Project",
-      "Recommendations"
+      "Hugging Face",
+      "Webcam Integration",
+      "Face Shape Analysis",
+      "Team Lead"
     ],
     "image": "/images/projects/appearance-recommendation.svg",
     "imageAlt": "Intelligence Appearance Recommendation System preview showing user inputs, matching logic, and recommendations flow.",
@@ -128,8 +135,9 @@
     "repoUrl": "",
     "isPrivateRepo": false,
     "highlights": [
-      "Designed and explored software workflows for generating appearance recommendations",
-      "Collaborative academic project — ready to add exact stack, features, and your contribution"
+      "Led the project team",
+      "Integrated webcam photo/video capture",
+      "Connected a Hugging Face model to detect face shape for recommendations"
     ]
   }
 ]
